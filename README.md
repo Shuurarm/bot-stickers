@@ -115,3 +115,7 @@ Android cierra apps en segundo plano para ahorrar batería; si cierra Termux, el
 - Cuando Termux pregunte "¿Dejar de optimizar el uso de la batería?", toca **Aceptar**. Si ya lo cancelaste: Ajustes → Aplicaciones → Termux → Batería → **Sin restricciones**.
 - Deja la pestaña de Termux abierta; no la cierres desde apps recientes.
 - En notificaciones debe aparecer Termux con "wake lock held"; si no, toca "Acquire wakelock". El `start.sh` ya lo activa solo.
+
+## Contador anónimo
+
+Al arrancar, el bot manda un ping con un ID aleatorio y su versión para saber cuántas instalaciones hay. No manda números, nombres ni mensajes. Para apagarlo: `"contador": false` en `config/settings.json`.

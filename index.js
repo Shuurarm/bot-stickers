@@ -9,6 +9,7 @@ const { Settings } = require('./lib/settings');
 const { Limits } = require('./lib/limits');
 const { createHandler } = require('./lib/handler');
 const { checkUpdate } = require('./lib/update');
+const { pingCounter } = require('./lib/counter');
 const pkg = require('./package.json');
 
 const settings = new Settings();
@@ -37,6 +38,7 @@ function mediaOf(message) {
 
 async function start() {
   await checkUpdate(pkg);
+  pingCounter();
   const {
     default: makeWASocket, useMultiFileAuthState, DisconnectReason,
     downloadMediaMessage, fetchLatestBaileysVersion, Browsers,
