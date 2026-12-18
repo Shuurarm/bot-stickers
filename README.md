@@ -54,7 +54,7 @@ Manda el comando junto con la foto/video, o respondiendo a un mensaje.
 | `.recortar` | Video → cuadrado 1:1 |
 | `.s-audio` | Poner/cambiar sonido a un sticker (responde al sticker y luego manda el audio) |
 | `.sr` | Reaccionar a un mensaje con un sticker |
-| `.s-name "paquete" "autor"` | Cambiar paquete y autor de un sticker |
+| `.sname autor` | Cambiar el autor de un sticker |
 
 ### Comandos del dueño
 
