@@ -51,8 +51,6 @@ Manda el comando junto con la foto/video, o respondiendo a un mensaje.
 | `.ss completo` | Con sonido, sin recortar |
 | `.ss <link>` | Con sonido desde un link |
 | `.toimg` | Sticker → imagen |
-| `.tomp4` | Sticker animado → video |
-| `.cmp3` | Video → MP3 |
 | `.recortar` | Video → cuadrado 1:1 |
 | `.s-audio` | Poner/cambiar sonido a un sticker (responde al sticker y luego manda el audio) |
 | `.sr` | Reaccionar a un mensaje con un sticker |
