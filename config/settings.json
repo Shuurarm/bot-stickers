@@ -1,0 +1,13 @@
+{
+  "paquete": "BotStickers",
+  "autor": "",
+  "autorQuienLoHace": true,
+  "grupos": true,
+  "privado": true,
+  "limite": false,
+  "links": true,
+  "gruposPermitidos": [],
+  "duracionDueno": 30,
+  "duracionUsuarios": 12,
+  "duracionTodos": false
+}
