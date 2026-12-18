@@ -11,7 +11,7 @@ y videos no salen de tu teléfono y tu sesión de WhatsApp se guarda solo ahí.
 
 ```bash
 pkg update -y && pkg install -y git
-git clone https://github.com/TU-USUARIO/bot-stickers.git
+git clone https://github.com/Shuurarm/bot-stickers.git
 cd bot-stickers
 bash start.sh
 ```
