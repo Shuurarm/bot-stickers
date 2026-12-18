@@ -22,7 +22,8 @@ execFileSync('ffmpeg', ['-y', '-f', 'lavfi', '-i', 'testsrc=size=720x1280:rate=3
 
 test('parser: prefijo punto y .ss', () => {
   assert.equal(parseCommand('.ss').cmd, 'ss');
-  assert.equal(parseCommand('.ss completo').completo, true);
+  assert.equal(parseCommand('.ss').completo, true);
+  assert.equal(parseCommand('.ss cuadrado').completo, false);
   assert.equal(parseCommand('.s "hola mundo"').texto, 'hola mundo');
   assert.equal(parseCommand('.s https://tiktok.com/x').link, 'https://tiktok.com/x');
   assert.equal(parseCommand('#s'), null); // # ya no

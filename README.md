@@ -43,12 +43,12 @@ Manda el comando junto con la foto/video, o respondiendo a un mensaje.
 | --- | --- |
 | `.menu` | Lista de comandos |
 | `.s` | Foto/video → sticker cuadrado |
-| `.s completo` | Sticker sin recortar (foto/video entero) |
+| `.s cuadrado` | Sticker recortado a cuadrado (por defecto sale tal cual, sin recortar) |
 | `.s "texto"` | Sticker con texto abajo |
 | `.s <link>` | Sticker desde link (TikTok, Facebook, X, YouTube, Instagram, Pinterest) |
-| `.s <link> completo` | Desde link, sin recortar |
+| `.s <link> cuadrado` | Desde link, recortado a cuadrado |
 | `.ss` | Video → sticker **con sonido** 🔊 |
-| `.ss completo` | Con sonido, sin recortar |
+| `.ss cuadrado` | Con sonido, recortado a cuadrado |
 | `.ss <link>` | Con sonido desde un link |
 | `.toimg` | Sticker → imagen |
 | `.recortar` | Video → cuadrado 1:1 |
