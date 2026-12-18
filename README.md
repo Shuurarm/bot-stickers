@@ -6,7 +6,7 @@ y videos no salen de tu teléfono y tu sesión de WhatsApp se guarda solo ahí.
 
 ## Instalación en Termux (Android)
 
-1. Instala **Termux** (desde F-Droid; la versión de Play Store está desactualizada).
+1. Instala **Termux** (desde Play Store).
 2. Abre Termux y pega estos comandos, uno por uno:
 
 ```bash
