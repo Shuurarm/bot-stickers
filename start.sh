@@ -9,7 +9,7 @@ if [ -d /data/data/com.termux ] || command -v pkg >/dev/null 2>&1; then
   command -v node   >/dev/null 2>&1 || pkg install -y nodejs
   command -v ffmpeg >/dev/null 2>&1 || pkg install -y ffmpeg
   command -v python >/dev/null 2>&1 || pkg install -y python
-  command -v yt-dlp >/dev/null 2>&1 || pip install -q yt-dlp || true
+  command -v yt-dlp >/dev/null 2>&1 || pip install -q "yt-dlp[default,curl-cffi]" || pip install -q yt-dlp || true
   command -v instaloader >/dev/null 2>&1 || pip install -q instaloader || true
 fi
 

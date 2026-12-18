@@ -55,7 +55,20 @@ async function start() {
     if (mode !== '2') {
       const number = (await ask('Número del bot con código de país (solo dígitos, ej. 5215512345678): '))
         .replace(/\D/g, '');
-      const code = await sock.requestPairingCode(number);
+      // Esperar a que el socket abra (primer QR) antes de pedir el código;
+      // si se pide antes, WhatsApp cierra con Connection Closed.
+      await new Promise(resolve => {
+        const to = setTimeout(resolve, 20000);
+        sock.ev.on('connection.update', ({ qr, connection }) => {
+          if (qr || connection === 'open') { clearTimeout(to); resolve(); }
+        });
+      });
+      let code;
+      for (let i = 0; i < 3 && !code; i++) {
+        try { code = await sock.requestPairingCode(number); }
+        catch { await new Promise(r => setTimeout(r, 3000)); }
+      }
+      if (!code) throw new Error('No se pudo generar el código de emparejamiento');
       console.log(`\n📲 En WhatsApp: Ajustes → Dispositivos vinculados → Vincular con número de teléfono`);
       console.log(`   Código: ${code}\n`);
     } else {
