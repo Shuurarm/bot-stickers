@@ -107,3 +107,11 @@ npm install
 npm test          # pruebas de conversión y comandos (sin WhatsApp)
 bash start.sh --dry-run
 ```
+
+## Que no se cierre en segundo plano
+
+Android cierra apps en segundo plano para ahorrar batería; si cierra Termux, el bot deja de responder. Igual que BotStickers:
+
+- Cuando Termux pregunte "¿Dejar de optimizar el uso de la batería?", toca **Aceptar**. Si ya lo cancelaste: Ajustes → Aplicaciones → Termux → Batería → **Sin restricciones**.
+- Deja la pestaña de Termux abierta; no la cierres desde apps recientes.
+- En notificaciones debe aparecer Termux con "wake lock held"; si no, toca "Acquire wakelock". El `start.sh` ya lo activa solo.

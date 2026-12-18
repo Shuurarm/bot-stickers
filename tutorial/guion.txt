@@ -1,0 +1,10 @@
+¿Quieres tu propio bot de stickers con sonido en WhatsApp? Se instala en Termux, gratis, y corre en tu propio teléfono. Te enseño paso a paso.
+Primero instala Termux desde Play Store, como indica BotStickers.
+Abre Termux y pega este comando. Instala Git, que necesitamos para bajar el bot.
+Ahora clona el repositorio oficial. Es público, no necesitas cuenta de GitHub.
+Entra a la carpeta y arranca el bot. La primera vez instala todo solo: Node, FFmpeg y las dependencias. Tarda unos minutos, ten paciencia.
+Cuando pregunte cómo vincular, elige la opción uno, código de emparejamiento, y escribe el número del bot con código de país. Usa un número aparte, no tu número principal.
+El bot te da un código de ocho letras. En WhatsApp ve a Ajustes, Dispositivos vinculados, Vincular un dispositivo, Vincular con número de teléfono, y escribe el código.
+Al conectar te pide el número del dueño: tu número personal. Solo ese número podrá usar los comandos de dueño.
+Y listo. Mándale punto menú para ver los comandos, una foto con punto ese para sticker normal, y un video con punto ese ese para sticker con sonido. Reacciona con reloj mientras trabaja y palomita cuando termina.
+El bot revisa GitHub al arrancar y te ofrece actualizar sin perder tu sesión. Recuerda: es un bot no oficial, úsalo con un número aparte y sin spam para cuidar tu cuenta.

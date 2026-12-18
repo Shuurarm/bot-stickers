@@ -25,4 +25,7 @@ if [ "$1" = "--dry-run" ]; then
 fi
 
 echo "🤖 Arrancando bot… (Ctrl+C para detener)"
+# Que Android no cierre el bot en segundo plano (igual que BotStickers)
+command -v termux-wake-lock >/dev/null 2>&1 && termux-wake-lock || true
+command -v termux-wake-lock >/dev/null 2>&1 && echo "🔋 Para que no se cierre al salir de Termux: si Android pregunta por la batería, toca Aceptar (o Ajustes → Aplicaciones → Termux → Batería → Sin restricciones) y deja la pestaña abierta."
 exec node index.js
